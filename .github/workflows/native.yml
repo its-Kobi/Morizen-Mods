@@ -61,7 +61,7 @@ jobs:
       - name: Install horizon-mixins
         run: |
           if [ ! -x work/tools/bin/horizon-mixins ]; then
-            cargo install --locked --git https://github.com/horizon-rust/horizon-mixins \
+            cargo install --locked --git https://github.com/arismoko/horizon-mixins \
               --rev "${{ steps.pins.outputs.mixins }}" --root work/tools
           fi
 
